@@ -1,0 +1,33 @@
+name: jt_calendar
+description: >-
+  A modern Flutter calendar widget inspired by JTCalendar (iOS).
+  Month & week views, horizontal/vertical scroll, event markers,
+  date selection (single, multiple, range), full customization,
+  and i18n support.
+version: 0.1.0
+homepage: https://github.com/artik0din/jt_calendar
+repository: https://github.com/artik0din/jt_calendar
+issue_tracker: https://github.com/artik0din/jt_calendar/issues
+topics:
+  - calendar
+  - widget
+  - date-picker
+  - events
+  - ui
+
+environment:
+  sdk: ^3.0.0
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.19.0
+  equatable: ^2.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
